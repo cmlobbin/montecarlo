@@ -7,6 +7,9 @@ montecarlo
 
 A Python package to implement montecarlo simulations.
 
+Instructions:
+To use this package, clone the repository and ensure that the BitString class, Ising Hamiltonian class, and MonteCarlo class are all installed. You can then use these classes to compute various energy states, magnetization states, and run montecarlo simulations.
+
 ### Copyright
 
 Copyright (c) 2026, Christina Lobbin
